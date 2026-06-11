@@ -167,3 +167,22 @@ def health_check():
 @app.get("/vehicle/{brand}/{model}")
 def get_vehicle(brand: str, model: str):
     return get_vehicle_details(db_connection, brand, model)
+
+'''
+
+Frontend
+    │
+    ▼
+main.py
+(1–175)
+    │
+    ├── Receives API Requests (73–175)
+    ├── Validates Input (85–145)
+    ├── Calls Backend Modules (18–48)
+    ├── Accesses Database (81–83)
+    └── Returns JSON Response
+    │
+    ▼
+Frontend Displays Result
+
+'''

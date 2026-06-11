@@ -121,3 +121,20 @@ def compute_suggested_price(predicted_price: float, damage_cost: float) -> float
     floor_price = predicted_price * 0.72
     suggested = predicted_price - damage_cost
     return round(max(suggested, floor_price), 2)
+
+'''
+main.py
+    │
+    ▼
+predictor.py (1–111)
+    │
+    ├── Import Libraries (11–13)
+    ├── Load ML Model (15–21)
+    ├── Predict Vehicle Price (24–40)
+    ├── Estimate Damage Cost (43–84)
+    ├── Calculate Confidence Score (87–105)
+    └── Compute Suggested Price (108–111)
+    │
+    ▼
+Return Prediction Result
+'''
